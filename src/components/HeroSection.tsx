@@ -55,10 +55,9 @@ export function HeroSection() {
             Shubham Agrawal
           </motion.h1>
           <motion.p variants={itemVariants} className="text-gray-200 mb-8 max-w-2xl">
-            I am a results-driven Software Developer with expertise in cloud-native 
-            backend systems, infrastructure-as-code, and full-stack platform development. I excel 
-            at designing scalable architectures, automating operations, and solving complex 
-            distributed-systems problems.
+            I design and build scalable backend services, cloud-native platforms, and distributed systems. 
+            With experience across Java, Python, AWS, and event-driven architectures, I enjoy solving complex 
+            engineering problems and building systems that are reliable, performant, and easy to evolve.
           </motion.p>
           <motion.div variants={itemVariants} className="flex gap-4">
             <motion.button

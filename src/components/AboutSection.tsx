@@ -26,31 +26,27 @@ export function AboutSection() {
           className="bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-white/10 space-y-6 text-gray-200"
         >
           <p>
-            I'm a passionate Software Development Engineer with experience building scalable, 
-            cloud-native applications from the ground up. My journey in software development 
-            began during my B.Tech in Electronics and Telecommunication, where I discovered my 
-            love for coding and problem-solving.
+            I'm a software engineer who enjoys building systems that solve complex problems at scale. 
+            My work sits at the intersection of backend engineering, distributed systems, and cloud infrastructure, 
+            with a focus on building software that is reliable, performant, and maintainable.
           </p>
           
           <p>
-            Currently working as a System Development Engineer 1 at Amazon's GREF Tech org, I 
-            specialize in building full-stack platforms on AWS — designing backend services in 
-            Python and FastAPI, infrastructure as code with CDK, and React-based frontends. I have 
-            hands-on experience across the stack, from database design to auto-scaling compute and 
-            CI/CD pipelines.
+            Currently, I'm a System Development Engineer at Amazon, where I work on cloud-native platforms and 
+            internal engineering systems. My work spans backend development with Python and FastAPI, AWS infrastructure, 
+            automation, service integrations, and building reliable workflows that scale.
           </p>
 
           <p>
-            I'm driven by the challenge of solving non-obvious, cross-system problems — whether 
-            that's designing around platform limitations, building configuration-driven systems 
-            that scale without code changes, or improving operational reliability through 
-            automation and monitoring.
+            Previously, at Oracle Financial Services, I worked on Java-based microservices, API security, and large-scale 
+            access management systems. Some of the problems I've tackled include redesigning an RBAC architecture spanning 
+            approximately 600 microservices and 8,000+ APIs, enabling SCIM-based migration for around 10,000 users, 
+            and improving a core account-creation API from 4 seconds to 500 milliseconds through caching and database optimizations.
           </p>
 
           <p>
-            Beyond my current role, I bring experience from Oracle Financial Services, where I 
-            worked on microservices architecture, API security, and high-performance logging 
-            systems, resolving 250+ bugs and feature enhancements across the platform.
+            I particularly enjoy engineering challenges that go beyond writing code like understanding system bottlenecks, 
+            designing reliable service interactions, improving performance, and finding ways to simplify complex architectures.
           </p>
 
           <p>
